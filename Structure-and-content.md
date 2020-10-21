@@ -1,7 +1,7 @@
 This wiki contains notes and references about the structure and the content of the ebook.
 
 # Book structure
-* Why I did it
+* Why I did it (problems to be address / gaps)
   * Cross-cultural
   * Interdisciplinary
   * Transdisciplinary
@@ -23,4 +23,5 @@ This wiki contains notes and references about the structure and the content of t
   * Imaginaries
   * Agency
 
+Source: Koseki-research_notes-triadic-20201021
 

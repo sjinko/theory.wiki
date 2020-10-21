@@ -1,0 +1,3 @@
+This wiki contains notes and references used to build the ebook
+
+[Pesquet, B. 2017 “How to launch your own open source book that’s popular and profitable” on *freeCodeCamp*. Online: Oct. 21, 2020. URL: https://www.freecodecamp.org/news/taking-off-the-successful-launch-of-an-open-source-book-7553a2262898/](https://www.freecodecamp.org/news/taking-off-the-successful-launch-of-an-open-source-book-7553a2262898/)

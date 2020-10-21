@@ -22,6 +22,7 @@ This wiki contains notes and references about the structure and the content of t
   * Aesthetics
   * Imaginaries
   * Agency
+  * AI
 
 Source: Koseki-research_notes-triadic-20201021
 

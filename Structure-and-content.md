@@ -24,5 +24,5 @@ This wiki contains notes and references about the structure and the content of t
   * Agency
   * AI
 
-Source: Koseki-research_notes-triadic-20201021
+Source: [Koseki-research_notes-triadic-20201021](https://github.com/sjinko/theory/blob/master/koseki-research_notes-triadic-20201021.png)
 
